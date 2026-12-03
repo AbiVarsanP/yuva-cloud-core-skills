@@ -1,7 +1,18 @@
 ﻿# Docker Python Application
 
-This project documents previous Python containerization practice.
+## Practical work completed
+- Created Dockerfiles for Python applications.
+- Built and inspected Docker images.
+- Ran and managed containers.
+- Practised multi-stage builds.
+- Used Docker volumes and networks.
+- Created multi-container applications using Docker Compose.
+- Practised container troubleshooting and Docker Scout security recommendations.
 
-Topics: Dockerfile, base images, image building, container execution, Docker Compose and image security recommendations.
+## Source project
+Local practice folder: Cloud Learning/week6-docker-practice
 
-Practical evidence is available in the learner's existing Docker practice workspace. The source files have not yet been copied into this repository.
+The project includes Python application files, Dockerfiles, requirements and screenshots.
+
+## Learning outcome
+Understood image creation, container execution, persistent storage, networking and multi-container application management.

@@ -1,7 +1,18 @@
 ﻿# Terraform Infrastructure
 
-This project documents previous Terraform practice with AWS.
+## Practical work completed
+- Configured the AWS Terraform provider.
+- Created an S3 bucket using Terraform.
+- Provisioned a VPC and public/private subnets.
+- Practised reusable Terraform modules.
+- Observed infrastructure drift and corrected it.
+- Practised a two-tier application infrastructure configuration.
+- Used init, validate, plan, apply and destroy commands.
 
-Topics: providers, resources, VPC, subnets, initialization, planning, applying, state inspection and resource destruction.
+## Source project
+Local practice folder: Cloud Learning/week7-terraform-practice
 
-Practical evidence is available in the learner's existing Terraform practice workspace. The source configuration files have not yet been copied into this repository.
+The folder contains exercises for S3, VPC, modules, state drift and a two-tier application.
+
+## Learning outcome
+Learned how Infrastructure as Code makes cloud infrastructure repeatable, reviewable and manageable.

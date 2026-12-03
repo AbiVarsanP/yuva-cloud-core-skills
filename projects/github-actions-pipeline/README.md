@@ -1,9 +1,18 @@
-﻿# GitHub Actions Pipeline
+﻿# GitHub Actions and CI/CD Pipeline
 
-This project documents a previous Python testing and Docker build workflow.
+## Practical work completed
+Created a GitHub Actions workflow for a Python application.
 
-The workflow used GitHub Actions to check out the repository, set up Python, run unit tests and build a Docker image.
+The workflow:
+- Checks out source code.
+- Runs Python unit tests.
+- Builds a Docker image.
+- Uses a GitHub secret in a test workflow.
 
-Reference repository: https://github.com/AbiVarsanP/week5-git-practice
+## Source repository
+https://github.com/AbiVarsanP/week10-capstone
 
-The original workflow remains in the reference repository; it has not yet been copied into this repository.
+The capstone repository contains application, Docker, Terraform and GitHub Actions-related project files.
+
+## Learning outcome
+Learned how CI workflows automate testing and container image builds whenever code changes are pushed.

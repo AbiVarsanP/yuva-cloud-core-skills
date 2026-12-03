@@ -1,7 +1,16 @@
 ﻿# AWS Core Services Practice
 
-Topics documented: EC2, S3, IAM, VPC and RDS, with conceptual coverage of Lambda and CloudWatch.
+## Topics
+Amazon EC2, S3, IAM, VPC, RDS, Lambda and CloudWatch.
 
-Practical evidence from earlier cloud learning includes IAM permissions and MFA, EC2 inspection, VPC networking and PostgreSQL RDS connectivity.
+## Practical work completed
+- Configured IAM users, groups, MFA and permissions.
+- Practised EC2 instance and Linux server management.
+- Created VPCs and public/private subnet configurations.
+- Practised PostgreSQL using Amazon RDS.
+- Inspected AMIs, instance details and security-group rules using AWS CLI.
 
-No new AWS resources are required for this documentation exercise. Refer to the learner's previous cloud lab records for original configurations and outputs.
+## Evidence
+Previous AWS practice exercises are documented in the learner's Cloud Learning workspace.
+
+No new AWS resources were created for this YuvaIntern documentation task.
